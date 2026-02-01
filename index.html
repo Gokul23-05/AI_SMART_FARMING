@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Smart Farming</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>AI Smart Farming System</h1>
+    <p>Flask Based Smart Agriculture</p>
+</header>
+
+<section class="container">
+
+    <div class="card">
+        <h2>🌱 Soil Monitoring</h2>
+        <p>Moisture: <span id="moisture">--</span>%</p>
+        <p>Temperature: <span id="temperature">--</span> °C</p>
+    </div>
+
+    <div class="card">
+        <h2>🌦 Weather Prediction</h2>
+        <p>Condition: <span id="weather">--</span></p>
+        <p>Rain Chance: <span id="rain">--</span>%</p>
+    </div>
+
+    <div class="card">
+        <h2>🚿 Irrigation</h2>
+        <p>Status: <span id="irrigation">--</span></p>
+    </div>
+
+    <div class="card">
+        <h2>🌾 Crop Health</h2>
+        <p>Status: <span id="crop">--</span></p>
+    </div>
+
+</section>
+
+<footer>
+    <button onclick="runAI()">Run AI Analysis</button>
+</footer>
+
+<!-- JavaScript (ONLY ONE, at bottom) -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
